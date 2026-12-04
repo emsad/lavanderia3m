@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lavanderia 3M – Home page stile B</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@500;600&display=swap" rel="stylesheet">
 <style>
 :root{--edge:clamp(16px,3.5vw,50px);--max:1440px;--mint-l:#CFF3E6;--mint-m:#2FBF8F;--mint-d:#0C7F5C;--navy:#0B2A3C;--blue:#1769C4;--bg:#F8FBFD;--sky:#DCEEFA;--mint:#CFF3E6;--sun:#FFE58A;--txt:#4B6578;--line:#E3ECF3}
 *{box-sizing:border-box;min-width:0}
@@ -23,9 +23,9 @@ body.scrolled .bar{background:rgba(255,255,255,.55)!important;backdrop-filter:bl
 .bar{max-width:var(--max);margin:0 auto;background:#fff;border-radius:50px;padding:10px 10px 10px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;box-shadow:0 2px 20px rgba(11,42,60,.05)}
 .bar nav{display:flex;gap:28px;flex-wrap:wrap;font-size:14px;color:var(--navy)}
 .hero{text-align:center;padding:72px 0 0}
-.hero h1{font-size:clamp(44px,6.6vw,104px);max-width:1240px;margin:0 auto}
-.hero h1 em{font-style:italic;font-weight:600;background:linear-gradient(100deg,var(--mint-m),var(--mint-d));-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em;position:relative;white-space:nowrap}
-.hero h1 em:after{content:"";position:absolute;left:2%;right:4%;bottom:.04em;height:.16em;border-radius:99px;background:var(--mint-l);z-index:-1}
+.hero h1{font-size:clamp(44px,6.6vw,104px);max-width:1240px;margin:28px auto 34px;line-height:1.08}
+.hero h1 em{font-family:Fraunces,serif;font-style:italic;font-weight:600;font-variation-settings:"opsz" 144;letter-spacing:-.01em;font-size:1.08em;line-height:.9;background:linear-gradient(100deg,#F2A900 0%,#FFC72C 45%,#FFE066 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .06em .04em;white-space:nowrap}
+.hero h1 br{display:none}@media(min-width:900px){.hero h1 br{display:inline}}
 .mega{width:calc(100% - 2*var(--edge));max-width:var(--max);margin-left:auto;margin-right:auto}
 .hero p.s{max-width:560px;margin:22px auto 0;font-size:16px}
 .tags{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:26px 0 44px}
@@ -92,7 +92,7 @@ footer a:hover{color:#fff}
 .word{font:500 clamp(48px,10.5vw,150px)/.8 Poppins;color:rgba(255,255,255,.14);letter-spacing:-.04em;text-align:center;margin:20px 0 -40px;white-space:nowrap}
 @media(min-width:1700px){body{font-size:16px}.mission{font-size:40px;max-width:1100px}}
 @media(max-width:800px){.sec,.hd2{grid-template-columns:1fr}}
-@media(max-width:700px){.list .it{grid-template-columns:40px 1fr}.list .it p,.list .it svg{grid-column:2}.float{display:none}}
+@media(max-width:700px){.bar nav{display:none}.bar .btn{padding:10px 16px;font-size:13px}.list .it{grid-template-columns:40px 1fr}.list .it p,.list .it svg{grid-column:2}.float{display:none}}
 </style>
 </head>
 <body>
@@ -104,7 +104,7 @@ footer a:hover{color:#fff}
 
 <div class="wrap hero">
 <p class="ey" style="justify-content:center">Noleggio biancheria e sanificazione premium per l'Ho.Re.Ca.</p>
-<h1>Liberiamo il <em>tempo</em> della tua struttura</h1>
+<h1>Liberiamo il <em>tempo</em><br> della tua struttura</h1>
 <p class="s">Il partner ideale per il noleggio biancheria e la sanificazione premium nel settore Ho.Re.Ca.</p>
 <div class="tags"><span>✓ Igiene certificata</span><span>✓ Puntualità</span><span>✓ Qualità premium</span></div>
 </div>
