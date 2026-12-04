@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#081D3A;--blue:#5B82F9;--yel:#F6E303;--bg:#F5F6F7;--mut:#5A687C;--line:#E3E7EE}
+:root{--edge:clamp(16px,3vw,48px);--navy:#081D3A;--blue:#5B82F9;--yel:#F6E303;--bg:#F5F6F7;--mut:#5A687C;--line:#E3E7EE}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;font:16px/1.6 Urbanist,sans-serif;color:#333;background:#fff;overflow-x:clip}
 a{color:inherit;text-decoration:none}
@@ -27,7 +27,7 @@ body.stuck header .nav{padding-top:10px;padding-bottom:10px}body.stuck header im
 @keyframes slidein{from{transform:translateY(-100%)}to{transform:none}}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:16px clamp(24px,4vw,64px);max-width:1440px;margin:0 auto}
 .nav nav{display:flex;gap:30px;flex-wrap:wrap;font-family:Outfit;font-size:15px;color:var(--navy)}
-.hero-sec{background:var(--bg);padding:0 16px 80px}
+.hero-sec{background:var(--bg);padding:0 var(--edge) 80px}
 .hero{position:relative;border-radius:24px;overflow:hidden;min-height:620px;background:var(--blue)}
 .hero>img{position:absolute;right:0;top:0;width:60%;height:100%;object-fit:cover;object-position:50% 40%}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--blue) 38%,rgba(91,130,249,.55) 62%,rgba(91,130,249,.15))}
@@ -86,7 +86,7 @@ section{padding:110px 0}
 .fc{border:1px solid var(--line);border-radius:18px;padding:24px}
 .fc h4{font-size:22px;font-weight:600;color:var(--blue);margin:16px 0 8px}
 .ic svg{overflow:visible}.ic{width:64px;height:64px;border-radius:50%;background:var(--navy);display:grid;place-items:center}
-.steps{background:var(--navy);color:#fff}
+.steps{background:var(--navy);color:#fff;margin:0 var(--edge);border-radius:24px}
 .steps h2{color:#fff}
 .sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:56px}
 .st{border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:28px;min-height:260px;display:flex;flex-direction:column;justify-content:space-between;background:rgba(255,255,255,.03)}
@@ -114,7 +114,7 @@ section{padding:110px 0}
 .sv img{width:100%;height:300px;object-fit:cover;border-radius:20px}
 .sv h4{font-size:24px;font-weight:600;margin:22px 0 8px}
 .sv a.more{color:var(--blue);font-weight:700;font-size:14px}
-.banner{margin:0 16px;border-radius:24px;overflow:hidden;position:relative;min-height:620px}
+.banner{margin:0 var(--edge);border-radius:24px;overflow:hidden;position:relative;min-height:620px}
 .banner>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .banner:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,29,58,.92) 35%,rgba(8,29,58,.45))}
 .banner .in{position:relative;z-index:1;max-width:1440px;margin:0 auto;padding:100px clamp(24px,4vw,64px)}.banner .in>div{max-width:560px}
@@ -130,7 +130,7 @@ section{padding:110px 0}
 .pc .t{display:inline-block;margin:20px 16px 0;background:#E8EEFF;color:var(--blue);border-radius:99px;padding:5px 12px;font-size:13px;font-weight:700}
 .pc h4{font-size:26px;font-weight:600;margin:14px 16px 8px}.pc p{margin:0 16px 22px}.pc .btn{margin-left:16px}
 .pc.on{background:var(--navy)}.pc.on h4{color:#fff}.pc.on p{color:rgba(255,255,255,.75)}.pc.on .t{background:var(--yel);color:var(--navy)}
-.cta{margin:0 16px;border-radius:24px;overflow:hidden;position:relative;text-align:center;background:var(--blue)}
+.cta{margin:0;border-radius:24px;overflow:hidden;position:relative;text-align:center;background:var(--blue)}
 .cta:before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;left:-200px;bottom:-360px;background:rgba(255,255,255,.08)}
 .cta .in:after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;right:-140px;top:-200px;border:1px solid rgba(255,255,255,.25);box-shadow:0 0 0 50px rgba(255,255,255,.05)}
 .cta>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -140,7 +140,7 @@ section{padding:110px 0}
 .cta .row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .cta .ck{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;margin-top:44px;color:#fff;font-size:15px}
 .cta .ck span{display:flex;gap:8px;align-items:center}
-footer{background:var(--navy);color:rgba(255,255,255,.7);margin-top:110px;padding:72px 0 30px;font-size:15px}
+footer{background:var(--navy);color:rgba(255,255,255,.7);margin:110px var(--edge) var(--edge);border-radius:24px;padding:72px 0 30px;font-size:15px}
 .ftop{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding-bottom:48px;margin-bottom:56px;border-bottom:1px solid rgba(255,255,255,.12)}
 .ftop nav{display:flex;gap:32px;flex-wrap:wrap;font:600 16px Urbanist;color:#fff}.ftop nav a:hover,.fl a:hover{color:var(--yel)}
 .fg{display:grid;grid-template-columns:1.3fr 1fr 1.1fr 1.3fr;gap:48px}
@@ -261,7 +261,7 @@ footer .bt{border-top:1px solid rgba(255,255,255,.12);margin-top:60px;padding-to
 </div>
 </div></section>
 
-<div class="cta" id="contatti">
+<div class="wrap"><div class="cta" id="contatti">
 <div class="in">
 <p class="lbl" style="color:#fff;opacity:.85">Specialisti nel noleggio e lavaggio industriale</p>
 <h2 class="h2">Diamo nuovo valore al tuo tempo e alla tua biancheria.</h2>
@@ -269,7 +269,7 @@ footer .bt{border-top:1px solid rgba(255,255,255,.12);margin-top:60px;padding-to
 <div class="row"><a class="btn by" href="#">Richiedi l'analisi gratuita</a><a class="btn bw" href="#">+39 02 8707 7292</a></div>
 <div class="ck"><span>✓ Analisi dei costi gratuita</span><span>✓ Logistica dedicata</span><span>✓ Standard di igiene garantiti</span></div>
 </div>
-</div>
+</div></div>
 
 <footer><div class="wrap">
 <div class="ftop"><img src="../assets/img/logo-white.png" alt="Lavanderia 3M" style="height:72px"><nav aria-label="Footer"><a href="#">Home</a><a href="#">Azienda</a><a href="#servizi">Servizi</a><a href="#settori">Settori</a><a href="#contatti">Contattaci</a></nav></div>
