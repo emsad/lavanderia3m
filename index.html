@@ -10,16 +10,16 @@
 <style>
 :root{--navy:#0B1E36;--blue:#183862;--mut:#5A687C;--line:#E3E7EE;--bg:#F5F6F8}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.6 Manrope,system-ui,sans-serif;color:var(--navy);background:var(--bg);min-height:100vh;display:flex;flex-direction:column}
+body{margin:0;font:16px/1.6 Manrope,system-ui,sans-serif;color:var(--navy);background:var(--bg);min-height:100vh;display:flex;flex-direction:column;text-align:center}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px;width:100%}
-header{padding:32px 0}
-main{flex:1;padding:24px 0 80px}
+header{padding:40px 0 0}header img{margin:0 auto}
+main{flex:1;display:flex;align-items:center;padding:40px 0 64px}
 .ey{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin:0 0 14px}
-h1{font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-.02em;font-weight:600;margin:0;max-width:760px}
-.intro{color:var(--mut);font-size:18px;max-width:620px;margin:18px 0 56px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:28px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-.02em;font-weight:600;margin:0 auto;max-width:760px}
+.intro{color:var(--mut);font-size:18px;max-width:620px;margin:18px auto 48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:28px;max-width:1100px;margin:0 auto;text-align:left}
 .card{background:#fff;border-radius:24px;padding:14px;box-shadow:0 24px 60px -20px rgba(11,30,54,.18);display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease}
 .card:hover{transform:translateY(-6px);box-shadow:0 36px 70px -20px rgba(11,30,54,.28)}
 .shot{border-radius:14px;overflow:hidden;aspect-ratio:16/10;background:var(--line)}
@@ -40,11 +40,11 @@ footer{padding:28px 0;color:var(--mut);font-size:14px;border-top:1px solid var(-
 <p class="intro">Apri le due versioni, scorrile fino in fondo e scegli quella che rappresenta meglio Lavanderia 3M.</p>
 <div class="grid">
 <a class="card" href="home-a/">
-<div class="shot"><img src="assets/img/anteprima-a.jpg" alt="Anteprima home page stile A"></div>
+<div class="shot"><img src="assets/img/anteprima-a.jpg?v=3" alt="Anteprima home page stile A"></div>
 <div class="body"><h2>Home page stile A</h2><span class="go">Apri <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
 </a>
 <a class="card" href="home-b/">
-<div class="shot"><img src="assets/img/anteprima-b.jpg" alt="Anteprima home page stile B"></div>
+<div class="shot"><img src="assets/img/anteprima-b.jpg?v=3" alt="Anteprima home page stile B"></div>
 <div class="body"><h2>Home page stile B</h2><span class="go">Apri <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
 </a>
 </div>
