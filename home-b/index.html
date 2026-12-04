@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lavanderia 3M – Home page stile B</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B2A3C;--blue:#1769C4;--bg:#F8FBFD;--sky:#DCEEFA;--mint:#CFF3E6;--sun:#FFE58A;--txt:#4B6578;--line:#E3ECF3}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:15px/1.7 Poppins,sans-serif;color:var(--txt);background:var(--bg);overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3,h4{font-family:Poppins;font-weight:500;color:var(--navy);margin:0;letter-spacing:-.02em;line-height:1.1}
+.ey{font:500 12.8px/1 Poppins;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin:0 0 16px;display:flex;align-items:center;gap:8px}
+.ey:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--blue)}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:30px;padding:12px 24px;font-weight:500;font-size:14px;background:var(--blue);color:#fff}
+.btn.dk{background:var(--navy)}.btn:hover{filter:brightness(1.1)}
+.top{padding:16px 24px 0}
+.bar{max-width:1080px;margin:0 auto;background:#fff;border-radius:50px;padding:10px 10px 10px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;box-shadow:0 2px 20px rgba(11,42,60,.05)}
+.bar nav{display:flex;gap:28px;flex-wrap:wrap;font-size:14px;color:var(--navy)}
+.hero{text-align:center;padding:72px 0 0}
+.hero h1{font-size:clamp(46px,8vw,112px);max-width:980px;margin:0 auto}
+.hero p.s{max-width:560px;margin:22px auto 0;font-size:16px}
+.tags{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:26px 0 44px}
+.tags span{background:#fff;border:1px solid var(--line);border-radius:30px;padding:6px 14px;font-size:13px;color:var(--navy);display:flex;gap:6px;align-items:center}
+.himg{position:relative;border-radius:20px;overflow:hidden;height:460px}
+.himg img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.float{position:absolute;left:-1px;bottom:72px;background:#fff;border-radius:0 20px 20px 0;padding:18px 22px;text-align:left;width:280px;box-shadow:0 12px 30px rgba(11,42,60,.12)}
+.float h4{font-size:18px;margin:8px 0 12px}
+.float .r{display:flex;gap:16px;font-size:12px}
+.float .r span{display:flex;flex-direction:column;align-items:center;gap:4px}
+.ok{width:22px;height:22px;border-radius:50%;background:var(--blue);display:grid;place-items:center}
+.book{background:var(--blue);color:#fff;border-radius:20px;padding:24px;margin-top:-48px;position:relative;z-index:2;box-shadow:0 20px 50px rgba(11,42,60,.08);text-align:left}
+.book form{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;align-items:end;margin-top:14px}
+.book h3{color:#fff}.book label{display:flex;flex-direction:column;gap:6px;font-size:12px;color:#fff;font-weight:500}
+.book input,.book select{font:inherit;font-size:14px;height:44px;border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:0 12px;background:rgba(255,255,255,.12);color:#fff}.book input::placeholder{color:rgba(255,255,255,.7)}.book select option{color:var(--navy)}
+.book .btn{background:var(--sun);color:var(--navy);font-weight:600}
+section{padding:100px 0}
+.mission{font:400 clamp(24px,2.6vw,34px)/1.3 Poppins;color:#111;letter-spacing:-.01em;max-width:900px;margin:0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px;align-items:stretch;margin-top:48px}
+.ph{position:relative;border-radius:20px;overflow:hidden;min-height:320px}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.txt{background:#fff;border-radius:20px;padding:36px;box-shadow:0 24px 60px -12px rgba(11,42,60,.14),0 4px 14px rgba(11,42,60,.04);display:flex;flex-direction:column;justify-content:center}.txt .btn{align-self:flex-start}
+.proc{background:var(--sky)}
+.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:40px}
+.pg{align-items:stretch}
+.rows{display:flex;flex-direction:column;gap:12px}
+.rw{flex:1;border-radius:20px;padding:24px 24px;display:flex;gap:18px;align-items:center;background:#fff}
+.rw b{font:500 14px Poppins;color:var(--blue);width:26px}
+.rw h4{font-size:18px;margin-bottom:2px}.rw p{margin:0;font-size:13px}
+.rw .pl{margin-left:auto;background:var(--navy);color:#fff;border-radius:30px;padding:5px 12px;font-size:11px;white-space:nowrap}
+.sec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.sc{background:#fff;border-radius:20px;padding:10px 10px 22px;display:flex;flex-direction:column}.sc .ph{min-height:240px;border-radius:14px}.sc h4{font-size:19px;margin:18px 12px 6px}.sc p{margin:0 12px;font-size:13px}
+.hd2{display:block}.hd2>p{margin:18px 0 0!important;font-size:17px;max-width:none}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:48px}
+.chips span{background:#fff;border:1px solid var(--line);border-radius:30px;padding:10px 18px;font-size:14px;color:var(--navy);display:flex;gap:8px;align-items:center}
+.list{border-top:1px solid var(--navy)}
+.list .it{display:grid;grid-template-columns:50px minmax(0,1.3fr) minmax(0,1fr) 40px;gap:20px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line)}
+.list .it b{color:var(--blue);font-weight:500;font-size:14px}
+.list .it h3{font-size:clamp(22px,2.4vw,30px)}
+.list .it p{margin:0;font-size:13px}
+.bento{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:40px}
+.big{position:relative;overflow:hidden;background:var(--blue);color:#fff;border-radius:20px;padding:30px;min-height:380px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;isolation:isolate}
+.big>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.big:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(160deg,rgba(23,105,196,.95) 30%,rgba(11,42,60,.82))}
+.big:after{content:"";position:absolute;right:-90px;top:-90px;width:280px;height:280px;border-radius:50%;border:1px solid rgba(255,255,255,.25);box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 80px rgba(255,255,255,.03);z-index:-1}
+.big .tp{display:flex;justify-content:space-between;align-items:center}
+.big .pill{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:30px;padding:5px 12px;font-size:12px}
+.big h3{color:#fff;font-size:clamp(64px,7vw,96px);line-height:.95}.big h3 sup{font-size:.4em;color:var(--sun);vertical-align:top;margin-left:4px}
+.big .ms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.25);padding-top:18px}
+.big .ms div{padding:0 14px;border-left:1px solid rgba(255,255,255,.2)}.big .ms div:first-child{padding-left:0;border:0}
+.big .ms b{display:block;font:500 24px/1.1 Poppins;color:#fff}.big .ms span{font-size:12px;color:#CFE2F7}
+.tl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.tl div{border-radius:20px;padding:24px}.tl h4{font-size:16px;margin:12px 0 6px}.tl p{margin:0;font-size:13px}
+.tl .w{grid-column:1/-1}
+footer{background:var(--navy);color:#A9BCC9;padding:80px 0 0;overflow:hidden}
+.ft{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px;align-items:center;padding-bottom:60px;border-bottom:1px solid rgba(255,255,255,.1)}
+.ft h2{color:#fff;font-size:clamp(32px,3.6vw,44px);max-width:440px}
+.nl{background:#fff;border-radius:20px;padding:26px}
+.nl h4{font-size:17px;margin-bottom:4px}.nl p{margin:0 0 14px;font-size:13px}
+.nl form{display:flex;gap:8px;flex-wrap:wrap}.nl input{flex:1 1 180px;font:inherit;font-size:14px;height:44px;border:1px solid var(--line);border-radius:30px;padding:0 16px}
+.fc{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:30px;padding:50px 0 30px;font-size:14px}
+.fc h5{color:#fff;font:500 14px Poppins;margin:0 0 12px}
+.word{font:500 clamp(48px,10.5vw,150px)/.8 Poppins;color:#334D5C;letter-spacing:-.04em;text-align:center;margin:20px 0 -40px;white-space:nowrap}
+@media(max-width:800px){.sec,.hd2{grid-template-columns:1fr}}
+@media(max-width:700px){.list .it{grid-template-columns:40px 1fr}.list .it p,.list .it svg{grid-column:2}.float{display:none}}
+</style>
+</head>
+<body>
+<div class="top"><div class="bar">
+<a href="#"><img src="../assets/img/logo.png" alt="Lavanderia 3M" style="height:44px"></a>
+<nav aria-label="Principale"><a href="#">Home</a><a href="#">Azienda</a><a href="#servizi">Servizi</a><a href="#settori">Settori</a><a href="#contatti">Contattaci</a></nav>
+<a class="btn" href="#contatti">Richiedi preventivo</a>
+</div></div>
+
+<div class="wrap hero">
+<p class="ey" style="justify-content:center">Noleggio biancheria e sanificazione premium per l'Ho.Re.Ca.</p>
+<h1>Liberiamo il tempo della tua struttura</h1>
+<p class="s">Il partner ideale per il noleggio biancheria e la sanificazione premium nel settore Ho.Re.Ca.</p>
+<div class="tags"><span>✓ Igiene certificata</span><span>✓ Puntualità</span><span>✓ Qualità premium</span></div>
+<div class="himg"><img src="../assets/img/hotel.jpg" alt="Camera d'albergo con biancheria bianca">
+</div>
+<div class="book" id="contatti">
+<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px"><h3 style="font-size:20px">Richiedi l'analisi dei costi gratuita</h3><span style="font-size:13px;color:rgba(255,255,255,.85)">Il nostro team ti risponderà entro 24 ore</span></div>
+<form onsubmit="return false">
+<label>Servizio<select><option>Noleggio biancheria</option><option>Lavaggio e sanificazione</option><option>Logistica e guardaroba</option><option>Consulenza e personalizzazione</option><option>Richiesta generica</option></select></label>
+<label>Struttura<input type="text" placeholder="Nome struttura"></label>
+<label>Email<input type="email" placeholder="nome@struttura.it"></label>
+<label>Telefono<input type="tel" placeholder="+39"></label>
+<button class="btn" style="border:0;height:44px;justify-content:center;cursor:pointer;font-family:inherit">Invia richiesta</button>
+</form>
+</div>
+</div>
+
+<section><div class="wrap">
+<p class="ey">Chi siamo</p>
+<p class="mission">Da anni siamo il punto di riferimento per le strutture Ho.Re.Ca. che non scendono a compromessi. Uniamo l'efficienza di una logistica avanzata alla cura artigianale per ogni singolo tessuto.</p>
+<div class="two"><div class="ph"><img src="../assets/img/stiratura.jpg" alt="Tovaglie stirate"></div>
+<div class="txt"><p style="margin:0 0 14px">La nostra azienda dispone di una struttura di 12.000 mq, progettata per gestire grandi volumi di lavoro con processi efficienti, spazi organizzati e tecnologie di ultima generazione.</p><p style="margin:0 0 24px">Ogni fase del servizio, dal ritiro alla cernita, dal lavaggio alla sanificazione, dalla stiratura al confezionamento, è pensata per assicurare un risultato costante e puntuale.</p><a class="btn" href="#">Scopri l'azienda</a></div></div>
+</div></section>
+
+<section class="proc"><div class="wrap">
+<div class="hd2"><div><p class="ey">Come lavoriamo</p>
+<h2 style="font-size:clamp(34px,4vw,48px)">Noi gestiamo la biancheria, tu i tuoi ospiti.</h2></div><p style="margin:0">Quattro passaggi, un solo referente: ogni fase è pensata per un risultato costante e puntuale.</p></div>
+<div class="pg"><div class="ph"><img src="../assets/img/stabilimento.jpg" alt="Carrelli di biancheria pronta"></div>
+<div class="rows">
+<div class="rw"><b>01</b><div><h4>Ritiro</h4><p>Programmato sugli orari della tua struttura.</p></div><span class="pl">Logistica dedicata</span></div>
+<div class="rw" style="background:var(--mint)"><b>02</b><div><h4>Cernita</h4><p>Ogni capo controllato prima del trattamento.</p></div><span class="pl">Controllo</span></div>
+<div class="rw" style="background:var(--sun)"><b>03</b><div><h4>Lavaggio e sanificazione</h4><p>Protocolli UV e cicli validati.</p></div><span class="pl">Igiene certificata</span></div>
+<div class="rw"><b>04</b><div><h4>Stiratura e consegna</h4><p>Confezionata, tracciata, pronta all'uso.</p></div><span class="pl">Puntualità</span></div>
+</div></div>
+</div></section>
+
+<section id="servizi"><div class="wrap">
+<div class="hd2" style="margin-bottom:56px"><div><p class="ey">I nostri servizi</p>
+<h2 style="font-size:clamp(34px,4vw,48px)">Cura per ogni tessuto</h2></div><p style="margin:0">Un unico fornitore per tutto il ciclo della biancheria: dal lavaggio al noleggio, fino alla consegna pronta all'uso.</p></div>
+<div class="list">
+<a class="it" href="#"><b>01</b><h3>Lavanderia e sanificazione</h3><p>Igiene totale garantita con protocolli UV e cicli validati.</p><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="1.5"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+<a class="it" href="#"><b>02</b><h3>Noleggio biancheria</h3><p>Reintegro annuale, consegne tracciate e gestione completa delle scorte.</p><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="1.5"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+<a class="it" href="#"><b>03</b><h3>Stiratura e confezionamento</h3><p>Ricami su misura e affiancamento nella scelta del tuo stile unico.</p><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="1.5"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+<a class="it" href="#"><b>04</b><h3>Logistica e guardaroba</h3><p>Ritiro e consegna programmati sui ritmi della tua struttura.</p><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="1.5"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+</div>
+</div></section>
+
+<section style="padding-top:0" id="settori"><div class="wrap">
+<div class="hd2"><div><p class="ey">Settori serviti</p><h2 style="font-size:clamp(34px,4vw,48px)">Soluzioni su misura per ogni struttura</h2></div><p style="margin:0">Hotel, B&amp;B, strutture ricettive, ristoranti, palestre, centri benessere e SPA.</p></div>
+<div class="sec">
+<a class="sc" href="#"><div class="ph"><img src="../assets/img/hotel.jpg" alt="Camera d'hotel"></div><h4>Hotel, B&amp;B e strutture ricettive</h4><p>Biancheria impeccabile, sempre sanificata e pronta all'uso.</p></a>
+<a class="sc" href="#" style="background:var(--mint)"><div class="ph"><img src="../assets/img/ristoranti.jpg" alt="Tavola apparecchiata"></div><h4>Ristoranti</h4><p>Tovagliato e tessili da sala curati in ogni dettaglio.</p></a>
+<a class="sc" href="#" style="background:var(--sun)"><div class="ph"><img src="../assets/img/spa.jpg" alt="SPA"></div><h4>Palestre, centri benessere e SPA</h4><p>Spugne e accappatoi morbidi, igienizzati a ogni ciclo.</p></a>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<p class="ey">Perché scegliere noi</p>
+<h2 style="font-size:clamp(30px,3.4vw,40px)">L'eccellenza che i tuoi clienti toccano con mano</h2>
+<div class="bento">
+<div class="big"><img src="../assets/img/stabilimento.jpg" alt="">
+<div class="tp"><span class="pill">Il nostro stabilimento</span><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFE58A" stroke-width="1.6"><path d="M3 21V9l6 4V9l6 4V5l6 4v12z"/></svg></div>
+<div><h3>12.000<sup>m²</sup></h3><p style="margin:10px 0 0;color:#E4EFFB;max-width:360px">A Cernusco sul Naviglio, progettato per grandi volumi con macchinari di ultima generazione.</p></div>
+<div class="ms"><div><b>24h</b><span>Tempo di risposta</span></div><div><b>3+</b><span>Servizi integrati</span></div><div><b>UV</b><span>Sanificazione</span></div></div>
+</div>
+<div class="tl">
+<div style="background:var(--mint)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="1.6"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/></svg><h4>Igiene certificata</h4><p>Protocolli UV e cicli di lavaggio validati.</p></div>
+<div style="background:var(--sun)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h4>Puntualità</h4><p>Consegne che seguono i ritmi del tuo business.</p></div>
+<div class="w" style="background:var(--sky)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="1.6"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7L12 3z"/></svg><h4>Qualità premium</h4><p>Cura artigianale che preserva qualità, morbidezza e durata di ogni tessuto.</p></div>
+</div>
+</div>
+
+</div></section>
+
+<footer><div class="wrap">
+<div class="ft"><h2>Diamo nuovo valore al tuo tempo e alla tua biancheria</h2>
+<div class="nl"><h4>Analisi dei costi gratuita</h4><p>Un preventivo personalizzato sui tuoi reali volumi di lavoro.</p><form onsubmit="return false"><input type="email" placeholder="La tua email" aria-label="Email"><button class="btn" style="border:0;cursor:pointer;font-family:inherit">Richiedi</button></form></div></div>
+<div class="fc">
+<div><img src="../assets/img/logo-white.png" alt="Lavanderia 3M" style="height:56px"><p style="margin:14px 0 0">Lavanderia industriale per il settore Ho.Re.Ca.</p></div>
+<div><h5>Servizi</h5>Lavanderia e sanificazione<br>Noleggio biancheria<br>Stiratura e confezionamento</div>
+<div><h5>Settori</h5>Hotel e B&amp;B<br>Ristoranti<br>Palestre, centri benessere e SPA</div>
+<div><h5>Contatti</h5>Via Torino 24/11, Cernusco sul Naviglio (MI)<br>+39 02 8707 7292<br>info@lavanderia3m.it</div>
+</div>
+<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px"><span>© Lavanderia 3M</span><a href="#">Privacy policy</a></div>
+<p class="word">Lavanderia 3M</p>
+</div></footer>
+</body>
+</html>
